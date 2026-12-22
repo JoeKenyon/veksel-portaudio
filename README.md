@@ -1,6 +1,6 @@
-[![macOS](https://github.com/JoeKenyon/veksel/actions/workflows/macos.yml/badge.svg)](https://github.com/JoeKenyon/veksel/actions/workflows/macos.yml)
-[![Linux](https://github.com/JoeKenyon/veksel/actions/workflows/linux.yml/badge.svg)](https://github.com/JoeKenyon/veksel/actions/workflows/linux.yml)
-[![Windows](https://github.com/JoeKenyon/veksel/actions/workflows/windows.yml/badge.svg)](https://github.com/JoeKenyon/veksel/actions/workflows/windows.yml)
+[![macOS](https://github.com/JoeKenyon/veksel-portaudio/actions/workflows/macos.yml/badge.svg)](https://github.com/JoeKenyon/veksel-portaudio/actions/workflows/macos.yml)
+[![Linux](https://github.com/JoeKenyon/veksel-portaudio/actions/workflows/linux.yml/badge.svg)](https://github.com/JoeKenyon/veksel-portaudio/actions/workflows/linux.yml)
+[![Windows](https://github.com/JoeKenyon/veksel-portaudio/actions/workflows/windows.yml/badge.svg)](https://github.com/JoeKenyon/veksel-portaudio/actions/workflows/windows.yml)
 
 # Veksel
 
