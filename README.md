@@ -13,7 +13,7 @@ Live-coded audio effects. Edit C in the window, press Compile, hear the change i
 ## Building
 
 ```
-git clone --recursive https://github.com/JoeKenyon/veksel
+git clone --recursive https://github.com/JoeKenyon/veksel-portaudio
 
 cd veksel
 
